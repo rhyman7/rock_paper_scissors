@@ -1,3 +1,4 @@
+import time
 import random
 choices = ["rock", "paper", "scissors"]
 user_choice = input("Type rock, paper, or scissors\n")
@@ -9,7 +10,9 @@ if lowercase_choice not in choices:
 
 print(f"You chose: {lowercase_choice}") 
 my_pick = random.choice(choices)
+time.sleep(.5)
 print(f"I chose: {my_pick}")
+time.sleep(.5)
 if lowercase_choice == my_pick:
     print("It's a tie")
 elif lowercase_choice == "rock" and my_pick == "paper":
